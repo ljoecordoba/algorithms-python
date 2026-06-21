@@ -1,0 +1,10 @@
+[project]
+name = "algorithms-python"
+version = "0.1.0"
+description = "Algorithms and data structures in Python with clear explanations"
+readme = "README.md"
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
